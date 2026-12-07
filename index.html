@@ -11,6 +11,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <link href="assets\css\custom.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
   <script src="assets\js\sketch.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.js"></script>
 
@@ -19,21 +20,27 @@
 <body>
   <!-- Wadah khusus untuk kanvas p5.js -->
   <div id="canvas-container"></div>
+  <!-- Cursor spotlight overlay -->
+  <div id="cursor-spotlight" aria-hidden="true"></div>
 
   <!-- Konten utama halaman web Anda, yang akan muncul di atas kanvas -->
   <main class="container">
-    <div class="profile">
-      <h1>Munazir Dzuana Setiawan</h1>
-      <p>&middot; Software Developer &middot;</p>
-    </div>
-    <div class="tabs">
-      <button class="tab-button" data-tab="expe">
-        Experience
-      </button>
-      <button class="tab-button" data-tab="play">
-        Playground</button>
-      <button class="tab-button" data-tab="contact">
-        Reach Me</button>
+    <div class="page-header">
+      <div class="profile">
+        <p class="muted-text jobs">&middot; Software Developer &middot;</p>
+
+        <h1>Munazir Dzuana</h1>
+        <p class="quote">I turn APIs and data into fast, clean, real-world products</p>
+      </div>
+      <div class="tabs">
+        <button class="tab-button" data-tab="expe">
+          Experience
+        </button>
+        <button class="tab-button" data-tab="play">
+          Playground</button>
+        <button class="tab-button" data-tab="contact">
+          Reach Me</button>
+      </div>
     </div>
     <div class="container-tabs">
 
@@ -51,26 +58,61 @@
       <!-- --------------------------------------------------------------------- -->
       <div id="play" class="tabs-content">
         <div class="filter-bar">
-            <div class="filter-pill active" onclick="filterCards('all', this)">All</div>
-            <div class="filter-pill" onclick="filterCards('web', this)">Web</div>
-            <div class="filter-pill" onclick="filterCards('mobile', this)">Mobile</div>
-            <div class="filter-pill" onclick="filterCards('ai', this)">Ai</div>
-            <div class="filter-pill" onclick="filterCards('tools', this)">Tools</div>
+          <div class="filter-pill active" onclick="filterCards('all', this)">All</div>
+          <div class="filter-pill" onclick="filterCards('web', this)">Web</div>
+          <div class="filter-pill" onclick="filterCards('mobile', this)">Mobile</div>
+          <div class="filter-pill" onclick="filterCards('ai', this)">Ai</div>
+          <div class="filter-pill" onclick="filterCards('tools', this)">Tools</div>
         </div>
         <div class="play-container" id="play-content">
+          <p class="play-empty-state" role="status" hidden>Nothing here yet, mate! Check back soon.</p>
           <!-- pill shortcut all-android-web-ai -->
-          
+
         </div>
       </div>
 
 
       <!-- --------------------------------------------------------------------- -->
-      <div id="contact" class="tabs-content frosted-glass">
-        <div class="container" id="-content">
-          <!-- pill shortcut all-android-web-ai -->
-          <h2>Reach Me</h2>
-          <p>my contact</p>
-          <a href="#">Tombol Contoh</a>
+      <div id="contact" class="tabs-content">
+        <div class="opportunity-banner frosted-glass">
+          <span class="material-icons" style="flex: 0 0 auto; margin-right: 1.25rem; font-size: 24px;">work_outline</span>
+          <span><strong>Open to Opportunities</strong> — Actively seeking new roles • Available for freelance</span>
+        </div>
+        <div class="contact-grid">
+          <button id="email-btn" type="button" class="contact-card contact-card--button frosted-glass glow-effect">
+            <span class="contact-card__icon material-icons">email</span>
+            <span>
+              <span class="contact-card__label" id="email-title">my E-Mail</span>
+              <span class="contact-card__meta">Copy address</span>
+            </span>
+          </button>
+
+          <a href="https://www.linkedin.com/in/munazirds" target="_blank" rel="noopener noreferrer"
+            class="contact-card frosted-glass glow-effect" aria-label="Visit my LinkedIn profile">
+            <span class="contact-card__icon material-icons">link</span>
+            <span>
+              <span class="contact-card__label">LinkedIn</span>
+              <span class="contact-card__meta">Connect with me</span>
+            </span>
+          </a>
+
+          <a href="https://github.com/mdzuana" target="_blank" rel="noopener noreferrer"
+            class="contact-card frosted-glass glow-effect" aria-label="Visit my GitHub profile">
+            <span class="contact-card__icon material-icons">code</span>
+            <span>
+              <span class="contact-card__label">GitHub</span>
+              <span class="contact-card__meta">See my work</span>
+            </span>
+          </a>
+
+          <a href="https://docs.google.com/document/d/1YiCyBhER4sD5ijF--SkcxgQqWtxb3VcdphM8pdSjVaE/edit?usp=sharing" target="_blank" rel="noopener noreferrer"
+            class="contact-card frosted-glass glow-effect" aria-label="View my resume">
+            <span class="contact-card__icon material-icons">description</span>
+            <span>
+              <span class="contact-card__label">Resume</span>
+              <span class="contact-card__meta">View my CV</span>
+            </span>
+          </a>
         </div>
       </div>
     </div>

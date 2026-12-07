@@ -46,11 +46,11 @@ experience.forEach((item, index) => {
       <div class="circle"></div>
       <div class="card-exp frosted-glass">
 
-        <div class="nav-arrow prev-arrow glow-effect" aria-label="Previous item">
+        <button type="button" class="nav-arrow prev-arrow glow-effect" aria-label="Previous work experience">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M15 18L9 12L15 6" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
           </svg>
-        </div>
+        </button>
 
         <div class="card-content">
           <div class="card-header">        
@@ -82,11 +82,11 @@ experience.forEach((item, index) => {
           </div>
         </div>
 
-        <div class="nav-arrow next-arrow glow-effect" aria-label="Next item">
+        <button type="button" class="nav-arrow next-arrow glow-effect" aria-label="Next work experience">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M9 18L15 12L9 6" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
           </svg>
-        </div>
+        </button>
 
       </div>
     </div>
