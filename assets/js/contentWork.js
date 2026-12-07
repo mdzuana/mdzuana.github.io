@@ -12,30 +12,31 @@ const experience = [
     tech: ["Javascript", "Typescript", "React.js", "Next", "WebSocket", "Mqtt", "Kafka"]
   },
   {
-    title: "Front-End Developer",
-    comp: "PT. Telkom Indonesia",
+    title: "Developer Intern",
+    comp: "PT Telkom Indonesia",
     date: "Apr 2024 - Sep 2024",
     desc: [
-      "Developed responsive real-time dashboards for an IoT platform to monitor and manage devices and sensor data, while supporting a scalable big data architecture.",
-      "Designed and developed end-to-end frontend interfaces for Trip AI, an AI-powered travel application, covering both user-facing features and a comprehensive admin dashboard while integrating core AI functionalities.",
-      "Integrated RESTful and MQTT connections to bridge backend AI and IoT systems with the UI.",
-      "Collaborated with backend teams to design a scalable system architecture for a Big Data IoT platform."
+      "Developed new features, fixed bugs, and optimized existing features for digitalpass.id, a digital product quality assurance platform.",
+      "Worked in a full agile team (PM, scrum master, UI/UX) across 10 sprints, participating in sprint planning, reviews, and retrospectives.",
+      "Resolved findings from team evaluations, including critical vulnerabilities, and contributed to a Heuristic Evaluation of the UI/UX.",
+      "Built the all-products status list on top of a heavy, non-paginated API by proposing a per-item API request approach, aligned with the FE mentor and UI/UX.",
+      "Identified inconsistent confirmation popups and consolidated them into one reusable component with standardized confirmation texts."
     ],
-    tech: ["Javascript", "Nuxt", "Jira", "Figma", "Git"]
+    tech: ["Javascript", "Vue.js", "Nuxt.js", "Figma", "Jira", "Git"]
   },
   {
-    title: "Full Stack Developer",
-    comp: "PT. Tech Mayantara Asia",
-    date: "Nov 2023 - Dec 2023",
+    title: "Fullstack Developer Intern",
+    comp: "PT TMA",
+    date: "2023",
     desc: [
-      "Developed responsive real-time dashboards for an IoT platform to monitor and manage devices and sensor data, while supporting a scalable big data architecture.",
-      "Designed and developed end-to-end frontend interfaces for Trip AI, an AI-powered travel application, covering both user-facing features and a comprehensive admin dashboard while integrating core AI functionalities.",
-      "Integrated RESTful and MQTT connections to bridge backend AI and IoT systems with the UI.",
-      "Collaborated with backend teams to design a scalable system architecture for a Big Data IoT platform."
+      "Built the Infrastructure Request System, an internal feature for submitting office equipment requests (e.g. laptops).",
+      "Implemented a linear approval workflow (submit, admin, director, revise/reject) with approval pages whose updates reflect in real time on the employee's request page.",
+      "Designed the database tables for infrastructure data and adjusted access roles without affecting existing ones.",
+      "Managed page access through the database using PostgreSQL and DBeaver."
     ],
-    tech: ["Python", "Javascript", "Nuxt", "Django", "PostgreSQL", "Figma"]
-  },
-]
+    tech: ["Vue.js", "Nuxt.js", "Tailwind CSS", "Django", "PostgreSQL", "DBeaver"]
+  }
+];
 
 const content = document.getElementById('exp-content');
 
